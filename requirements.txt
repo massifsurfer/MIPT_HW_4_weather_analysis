@@ -1,0 +1,8 @@
+peewee
+requests
+matplotlib
+pandas
+numpy
+scipy
+beautifulsoup4
+python-dotenv
